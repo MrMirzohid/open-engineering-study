@@ -331,3 +331,26 @@ a {
     padding: 24px;
   }
 }
+
+/* COURSE SEARCH */
+
+.search-box {
+  max-width: 550px;
+  margin: 0 auto 35px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 16px 20px;
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+  transition: .2s;
+}
+
+.search-box input:focus {
+  border-color: #155eef;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, .12);
+}
